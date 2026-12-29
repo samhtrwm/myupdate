@@ -1,0 +1,7 @@
+{
+    "version":  "5.8.4",
+    "date":  "2026-12-29",
+    "downloadUrl":  "https://raw.githubusercontent.com/samhtrwm/myupdate/main/apps/emti7anat-android/emti7anat.apk",
+    "sha256":  "c25f05549676d4deec1883fe9182169e55b93d5d725232532f367f2228d3be85",
+    "notes":  "إضافة ميزة التحديث الذكي التلقائي مع شريط التقدم المباشر للتحميل والتحقق من سلامة الحزمة SHA-256، مع تحسينات التوافق مع أندرويد الحديث."
+}
