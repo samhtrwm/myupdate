@@ -1,7 +1,7 @@
 {
-    "version":  "6.0.2",
-    "date":  "2026-12-30",
+    "version":  "6.1.0",
+    "date":  "2026-12-31",
     "downloadUrl":  "https://raw.githubusercontent.com/samhtrwm/myupdate/main/MExam.exe",
-    "sha256":  "227e957a8f05294e204ed2bc1796db2d5d7ae3584cdb4928ab36b8fa95693ba8",
-    "notes":  "تحديث MExam Pro Desktop v6.0.2: إصلاح جذري لمشكلة رفض الاتصال عند إدراج أو إضافة سؤال أو إعادة التحميل وتحصين خادم البرنامج المحلي، مع تشغيل كامل لجميع أدوات المساعد الذكي وتصدير PDF وExcel ومجلدات الصفوف."
+    "sha256":  "ff8fec964d69f059f4feb24430fb4ededafb65affd444504a2e245b8f4c1ab2d",
+    "notes":  "تحديث MExam Pro Desktop v6.1.0: تكبير شاشة إدخال المحرر بوضع الشاشة المريحة مع التحكم بالتكبير، وإضافة 10 حركات وتأثيرات تفاعلية احترافية (Toggle Squish, Hold to Confirm, Magnetic Button, Tab Pill Glide, Skeleton Handoff, Button to Progress, Origin-Aware Menu, Search Expand, Velocity Tilt, Liquid Heart مع المفضلة الحقيقية)."
 }
