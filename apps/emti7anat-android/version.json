@@ -1,7 +1,7 @@
 {
-    "version":  "6.1.1",
+    "version":  "6.1.2",
     "date":  "2026-12-31",
-    "downloadUrl":  "https://github.com/samhtrwm/myupdate/releases/download/emti7anat-android-v6.1.1/emti7anat.apk",
-    "sha256":  "ab9b47852dd279a6a849166c2b666af433400f3298de247b2b6a30b73e0d5685",
-    "notes":  "تحديث v6.1.1 pro: إصلاح جذري لمشكلة التوقف عند فتح التطبيق (معالجة تلف السجلات في تهيئة بيانات الاختبار وإرسال الصور ومنع تحديث القائمة المبكر قبل بناء الواجهة)، مع إضافة 10 حركات وتفاعلات احترافية سلسة في التطبيق وواجهات الويب (Toggle Squish، Hold to Confirm، Magnetic Button، Tab Pill Glide، Skeleton Handoff، Button to Progress، Origin-Aware Menu، Search Expand، Velocity Tilt، Liquid Heart) وتحسين استجابة الثيمات والبطاقات."
+    "downloadUrl":  "https://github.com/samhtrwm/myupdate/releases/download/emti7anat-android-v6.1.2/emti7anat.apk",
+    "sha256":  "2084c04c4a2fd07a774229f7d724cd1f3386263115bcaaf6f8c3c51fc0c11490",
+    "notes":  "إصلاح جذري لمشكلة التوقف عند فتح التطبيق عبر إصدارات أندرويد 6 إلى 17 (معالجة VerifyError وتعارض السجلات في htmlpreviewbuilder)، مع الحفاظ على جميع الحركات التفاعلية الاحترافية والتحسينات."
 }
