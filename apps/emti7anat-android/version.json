@@ -1,7 +1,7 @@
 {
-    "version":  "6.0.3",
+    "version":  "6.0.4",
     "date":  "2026-12-31",
     "downloadUrl":  "https://raw.githubusercontent.com/samhtrwm/myupdate/main/apps/emti7anat-android/emti7anat.apk",
-    "sha256":  "0a6b267f408f10f5f208b8ba4ff7f55f70bce1a34626f7bccfb8c186c35ed466",
-    "notes":  "تحديث v6.0.3 pro: إصلاح جذري لمشكلة إغلاق التطبيق عند التشغيل (تمت إضافة الدالة الناقصة NativeAIBridge.syncBeforePreview التي يعتمد عليها محرر المعاينة exameditorpage._updateexampreview، وتصحيح استدعاء getObject عبر AbsObjectWrapper واستبدال setTag بمجموعة WeakHashMap لتجنب أي رفض في إطارات الأندرويد المختلفة)، مع الحفاظ على كافة مزايا الجداول الذكية والتبديل التلقائي للغة الإنجليزية والتراجع الشامل والطباعة الجماعية وتأكيد الخروج."
+    "sha256":  "6ddde687098f8251916df3b3434ec8866c4151b28b8d92c7763adf820b6dd9ca",
+    "notes":  "تحديث v6.0.4 pro: حل جذري لمشكلة إغلاق التطبيق عند الفتح لجميع إصدارات أندرويد من 6 إلى 17 (تمت إزالة ربط RippleDrawable واستبدال خلفيات أزرار وبطاقات B4A أثناء بناء الواجهة في b4xmainpage وexameditorpage وSamSavedExamsHelper والتي كانت تتعارض مع ViewWrapper ومحرك الرسم، مع تحصين دوال بدء التشغيل والتحديث التلقائي ضد أخطاء النظام عبر API 23-37)، مع الحفاظ على جميع مزايا التعديل والطباعة وتنسيق الجداول والتراجع الشامل."
 }
