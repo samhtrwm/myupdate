@@ -1,7 +1,7 @@
 {
-    "version":  "6.1.2",
-    "date":  "2026-12-31",
-    "downloadUrl":  "https://github.com/samhtrwm/myupdate/releases/download/emti7anat-android-v6.1.2/emti7anat.apk",
-    "sha256":  "2084c04c4a2fd07a774229f7d724cd1f3386263115bcaaf6f8c3c51fc0c11490",
-    "notes":  "إصلاح جذري لمشكلة التوقف عند فتح التطبيق عبر إصدارات أندرويد 6 إلى 17 (معالجة VerifyError وتعارض السجلات في htmlpreviewbuilder)، مع الحفاظ على جميع الحركات التفاعلية الاحترافية والتحسينات."
+    "version":  "6.1.3",
+    "date":  "2027-01-01",
+    "downloadUrl":  "https://github.com/samhtrwm/myupdate/releases/download/emti7anat-android-v6.1.3/emti7anat.apk",
+    "sha256":  "a93f658616eba799a012664b67c8043431d3aeef04d1d13dc61cffb9deca4ebe",
+    "notes":  "إصلاح إضافة أكثر من ٤ بنود في سؤال التوصيل في كلا العمودين والتحويل التلقائي بين الأنماط ومنع فقدان التركيز، تحسين شامل لفرز وترتيب الاختبارات ومجلدات الصفوف أبجدياً وتاريخياً بدون تلخبط، وترتيب أشرطة المحرر في الوضعين الليلي والنهاري مع دعم حقل العمود (ب) في المساعد الذكي."
 }
